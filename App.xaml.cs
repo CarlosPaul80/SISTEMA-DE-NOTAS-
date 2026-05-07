@@ -1,4 +1,4 @@
-﻿using Microsoft.Extensions.DependencyInjection;
+﻿using Microsoft.Maui.Controls;
 
 namespace NOTAS_ESTUDIANTE
 {
@@ -7,11 +7,13 @@ namespace NOTAS_ESTUDIANTE
         public App()
         {
             InitializeComponent();
+            // Ya no asignamos MainPage aquí.
         }
 
+        // Método moderno de MAUI para inicializar la ventana raíz
         protected override Window CreateWindow(IActivationState? activationState)
         {
-            return new Window(new AppShell());
+            return new Window(new NavigationPage(new LoginPage()));
         }
     }
 }

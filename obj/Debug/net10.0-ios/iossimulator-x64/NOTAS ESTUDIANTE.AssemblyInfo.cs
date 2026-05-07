@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NOTAS ESTUDIANTE")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+bd63ee814d323325c4dd93ec176ecc97a8beed1d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+7c2a19fb52af3859a5d3bde5dd04ca1186df31f8")]
 [assembly: System.Reflection.AssemblyProductAttribute("NOTAS ESTUDIANTE")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NOTAS ESTUDIANTE")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
